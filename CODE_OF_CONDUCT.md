@@ -9,15 +9,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/nhOaYDvwE1BEDEKFx">
+<a href="https://share.google/RFJIet5eFeAEoeFg1">
   <img src="https://img.shields.io/badge/📚_BROWSE_LIBRARY-10B981?style=for-the-badge&logo=openai&logoColor=white&labelColor=047857" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/nhOaYDvwE1BEDEKFx">
+<a href="https://share.google/RFJIet5eFeAEoeFg1">
   <img src="https://img.shields.io/badge/📥_GET_SOURCE-047857?style=for-the-badge&logo=github&logoColor=white&labelColor=064E3B" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/nhOaYDvwE1BEDEKFx">
+<a href="https://share.google/RFJIet5eFeAEoeFg1">
   <img src="https://img.shields.io/badge/🤝_CONTRIBUTE-34D399?style=for-the-badge&logo=git&logoColor=white&labelColor=10B981" height="50"/>
 </a>
 
@@ -222,7 +222,7 @@ Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
 
 <div align="center">
 
-<a href="https://share.google/nhOaYDvwE1BEDEKFx">
+<a href="https://share.google/RFJIet5eFeAEoeFg1">
   <img src="https://img.shields.io/badge/⬇️_BROWSE_LIBRARY-10B981?style=for-the-badge&logo=openai&logoColor=white&labelColor=047857" height="55"/>
 </a>
 
